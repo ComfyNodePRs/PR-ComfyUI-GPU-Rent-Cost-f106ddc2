@@ -1,0 +1,18 @@
+[project]
+name = "gpu-rent-cost"
+version = "1.0.0"
+description = "See what a batch of video clips, images or LoRA training steps costs on each rented cloud GPU at today's prices, and how long it takes. Built on timings of nine real cards; enter your own run time to fit it to your workflow."
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = []
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/founden-bot/ComfyUI-GPU-Rent-Cost"
+Documentation = "https://github.com/founden-bot/ComfyUI-GPU-Rent-Cost#readme"
+"Bug Tracker" = "https://github.com/founden-bot/ComfyUI-GPU-Rent-Cost/issues"
+
+[tool.comfy]
+PublisherId = "fastgpu"
+DisplayName = "GPU Rent Cost"
+Icon = "https://raw.githubusercontent.com/founden-bot/ComfyUI-GPU-Rent-Cost/main/icon.png"

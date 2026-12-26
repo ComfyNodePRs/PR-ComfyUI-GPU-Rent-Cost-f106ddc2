@@ -1,0 +1,4 @@
+tests/
+screenshot.png
+__pycache__/
+.github/
